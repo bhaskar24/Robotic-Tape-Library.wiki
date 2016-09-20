@@ -1,0 +1,8 @@
+# This is a wiki for Assignment #GP6 in CS822
+
+## Weekly progress
+
+### Week 1 (September 15-21,2016)
+
+- Completed setting up a github repo for this project
+- Consulted the course instructor to get started with the understanding of TCP-LP
